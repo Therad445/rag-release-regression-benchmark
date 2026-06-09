@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data and generated artifacts
+data/raw/
+data/processed/
+data/external/
+experiments/runs/
+experiments/results/
+*.log
+*.sqlite
+*.db
+
+# Model/vector artifacts
+*.faiss
+*.pkl
+*.bin
+*.pt
+*.safetensors
+
+# Papers/build
+paper/build/
+thesis/build/
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
